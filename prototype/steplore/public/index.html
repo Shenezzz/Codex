@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore your neighborhood on foot with StepLore.">
+<title>StepLore — Explore on foot</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<aside class="rail">
+  <div class="brand"><span class="brand-icon" data-icon="compass"></span>Step<span>Lore</span></div>
+  <div class="nav-label">PLAY</div>
+  <nav aria-label="Game">
+    <button class="nav active" data-view="explore"><i data-icon="map"></i>Explore</button>
+    <button class="nav" data-view="badges"><i data-icon="award"></i>Achievements</button>
+    <button class="nav" data-view="friends"><i data-icon="users"></i>Friends</button>
+  </nav>
+  <div class="rail-bottom"><span class="avatar">Y</span><div><b>Explorer</b><small>YOUR PROFILE</small></div></div>
+</aside>
+<main>
+<header><div class="eyebrow"><span></span> EXPLORER DASHBOARD</div><div class="mode-control"><label for="mode">MODE</label><select id="mode"><option value="demo">Demo neighborhood</option><option value="gps">Live GPS</option></select></div></header>
+<section id="explore" class="view">
+  <div class="intro"><div><h1>Explore the map<span>.</span></h1><p>Walk new streets, uncover local spots, and make the map yours.</p></div><button class="primary" id="walk"><i data-icon="walk"></i>Start walk</button></div>
+  <div class="layout">
+    <div class="map-card">
+      <div class="map-top"><div class="map-symbol" data-icon="map"></div><div><h2 id="map-title">Riverside District</h2><p id="map-sub">Demo neighborhood</p></div><span class="live-pill"><span></span><span id="map-mode">DEMO MAP</span></span></div>
+      <div class="map-viewport" id="viewport">
+        <canvas id="map" aria-label="Exploration map with fog over unexplored areas"></canvas>
+        <div class="map-compass" aria-hidden="true">N<span>▲</span></div>
+        <div id="pins"></div>
+        <div class="map-controls"><button id="zoom-in" title="Zoom in" aria-label="Zoom in">+</button><button id="zoom-out" title="Zoom out" aria-label="Zoom out">−</button><button id="center" data-icon="target" title="Center map" aria-label="Center map"></button></div>
+        <div class="spot-detail" id="spot-detail" hidden></div>
+        <div class="map-credit" id="credit" hidden><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a></div>
+      </div>
+      <div class="map-footer"><div class="legend"><span><i></i>Explored</span><span><i></i>Unexplored</span><span><i></i>Local spot</span></div><span id="walk-status" role="status">Start a walk to reveal new streets.</span><button id="step" class="secondary" hidden>Simulate a step</button></div>
+    </div>
+    <div class="side">
+      <section class="card progress"><div class="card-heading"><i data-icon="target"></i><h2>Exploration</h2></div><div class="progress-number"><strong id="total">1</strong><span id="total-caption">of 35 areas explored</span></div><div class="bar"><span id="bar-fill"></span></div><div class="progress-foot"><span id="progress-note">Riverside District</span><b id="percentage">3%</b></div></section>
+      <section class="card nearby"><div class="card-heading"><i data-icon="pin"></i><h2>Local spots</h2><span class="count" id="spot-count">0</span></div><div id="spot-list"></div></section>
+      <section class="card next"><div class="card-heading"><i data-icon="award"></i><h2>Next achievement</h2></div><div id="next-award"></div><button class="text-button" data-view="badges">View achievements <span>›</span></button></section>
+    </div>
+  </div>
+</section>
+<section id="badges" class="view" hidden><div class="intro"><div><h1>Achievements<span>.</span></h1><p id="badge-summary"></p></div></div><div id="badge-grid"></div></section>
+<section id="friends" class="view" hidden><div class="intro"><div><h1>Friends leaderboard<span>.</span></h1><p>Compare how many new areas you and your friends explore this week.</p></div></div><div class="friends-layout"><section class="card"><div class="card-heading"><i data-icon="users"></i><h2>This week</h2><span class="count" id="board-mode"></span></div><div id="leaderboard"></div></section><section class="card"><div class="card-heading"><i data-icon="link"></i><h2>Play with friends</h2></div><form id="friend-form"><label>Display name<input name="name" required maxlength="28" placeholder="Your explorer name"></label><label>Group code<input name="room" maxlength="16" placeholder="Leave blank to create a group"></label><button class="primary" type="submit">Join or create group</button></form><div id="group-tools" hidden><button id="copy" class="secondary">Copy invite link</button><button id="leave" class="text-button">Leave group</button></div><p id="friend-status" role="status"></p></section></div></section>
+</main>
+</body>
+</html>
