@@ -219,4 +219,37 @@ WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-to
 WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'adb.exe: device offline'
 WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'adb.exe: device offline'
 WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'adb.exe: device offline'
-WARNING      | adb command 'C:\Users\she
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'adb.exe: device offline'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'adb.exe: device offline'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'adb.exe: device offline'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+WARNING      | adb command 'C:\Users\shene\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'cmd: Can't find service: activity'
+INFO         | Boot completed in 100709 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+INFO         | IPv4 server found: 192.168.12.1
+INFO         | Ignore IPv6 address: d8be:a6c:fd01:0:a2:a6c:fd01:0
+INFO         | Ignore IPv6 address: d8be:a6c:fd01:0:a2:a6c:fd01:0
+INFO         | Ignore IPv6 address: d8be:a6c:fd01:0:a2:a6c:fd01:0
+INFO         | IPv4 server found: 192.168.12.1
+INFO         | Ignore IPv6 address: d8be:a6c:fd01:0:a2:a6c:fd01:0
+INFO         | Ignore IPv6 address: d8be:a6c:fd01:0:a2:a6c:fd01:0
+INFO         | Ignore IPv6 address: d8be:a6c:fd01:0:a2:a6c:fd01:0
+INFO         | IPv4 server found: 192.168.12.1
+INFO         | Ignore IPv6 address: d8be:a6c:fd01:0:a2:a6c:fd01:0
+INFO         | Ignore IPv6 address: d8be:a6c:fd01:0:a2:a6c:fd01:0
+INFO         | Ignore IPv6 address: d8be:a6c:fd01:0:a2:a6c:fd01:0
+INFO         | Wait for emulator (pid 21796) 20 seconds to shutdown gracefully before kill;you can set environment variable ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL(in seconds) to change the default value (20 seconds)
+
+WARNING      | Not saving state: RAM not mapped as shared
+INFO         | Saving snapshot 'default_boot' took 10 ms
+INFO         | removeAll
+WARNING      | Netsim Wifi dns:///localhost:64978 is gone due to Stream removed (CANCELLED)
