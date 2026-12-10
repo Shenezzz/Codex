@@ -1,0 +1,10 @@
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+coverage/
+.idea/
+*.iml
+.env*
+!.env.example
+supabase/.temp/
+supabase/.branches/

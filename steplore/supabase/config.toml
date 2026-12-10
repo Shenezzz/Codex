@@ -1,0 +1,9 @@
+project_id = "steplore"
+
+[functions.exploration]
+# The function verifies the caller's access token with Supabase Auth.
+verify_jwt = false
+
+[functions.delete-account]
+# The handler verifies the bearer token and the current password with Auth.
+verify_jwt = false
