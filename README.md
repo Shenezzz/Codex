@@ -4,7 +4,7 @@
 
 **Turn an ordinary walk into an expedition.** StepLore is a fitness experience that transforms the streets around you into a map of places you've explored—giving every step a purpose beyond the step count.
 
-[Explore the app](#the-experience) · [How it works](#under-the-hood) · [Get started](#get-started) · [Project status](#project-status)
+[▶ Watch the demo](https://drive.google.com/file/d/1Al4Klv_sYU7VG8rwA0gS6oW5LTGv56a-/view) · [Explore the app](#the-experience) · [Get started](#get-started) · [Project status](#project-status)
 
 ---
 
@@ -24,6 +24,22 @@ By combining walking with the satisfaction of revealing a game map, StepLore giv
 4. **See your activity add up.** Your explorer journal brings together your expeditions, distance, explored area, local coverage, activity calendar, and unlockable titles.
 
 Interrupted walk? Progress is saved on the device, and a recovered walk resumes in a paused state. Finished walks can wait for a connection and sync later.
+
+## A look at StepLore
+
+From finding your place on the map to reviewing a walk, every screen is designed to make movement feel like discovery.
+
+<p align="center">
+  <img src="docs/screenshots/explore.jpeg" alt="Explore map with a walk ready to review" width="23%" />
+  <img src="docs/screenshots/walk-summary.jpeg" alt="Walk summary showing distance, active time, and exploration awaiting sync" width="23%" />
+  <img src="docs/screenshots/badges.jpeg" alt="Exploration and distance badge screen" width="23%" />
+  <img src="docs/screenshots/profile.jpeg" alt="Explorer profile and map avatar choices" width="23%" />
+</p>
+<p align="center"><strong>Explore</strong> &nbsp; · &nbsp; <strong>Review your walk</strong> &nbsp; · &nbsp; <strong>See badges</strong> &nbsp; · &nbsp; <strong>Make it yours</strong></p>
+
+These screenshots show a prototype build; the current native app's Badges and Friends tabs remain placeholders. See [project status](#project-status) for details.
+
+**[Watch the StepLore demo →](https://drive.google.com/file/d/1Al4Klv_sYU7VG8rwA0gS6oW5LTGv56a-/view)**
 
 ## Under the hood
 
